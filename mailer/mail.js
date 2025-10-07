@@ -13,7 +13,7 @@ const transporter = nodemailer.createTransport({
 const sendCourseEmail = async (to, course, htmlTemplate) => {
   try {
     await transporter.sendMail({
-      from: `${process.env.EMAIL_USER}`,
+      from: process.env.EMAIL_USER,
       to,
       subject: `New Course Available: ${course.courseTitle}`,
       html: htmlTemplate,
