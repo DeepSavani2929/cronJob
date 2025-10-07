@@ -33,7 +33,6 @@ const generateCourseEmail = (course) => {
         </a>
       </div>
 
-      <!-- Footer -->
       <div style="background-color:#f4f4f4; padding:15px; text-align:center; font-size:12px; color:#777;">
         You are receiving this email because you subscribed to our courses. <br>
         If you do not wish to receive these emails, you can unsubscribe at any time.

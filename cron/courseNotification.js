@@ -17,9 +17,6 @@ cron.schedule("*/30 * * * *", async () => {
     }
 
     currentIndex = (currentIndex + 1) % courses.length;
-    // console.log(courses.length)
-    // console.log(currentIndex)
-
   } catch (error) {
     console.error(" Error sending course email:", error);
   }
